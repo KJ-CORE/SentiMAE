@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Caches
+.pytest_cache/
+.cifar10_cache/
+
+# Environments
+vit_env/
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Dataset and Output directories
+data/
+checkpoints/
+results/
+*.pth
+*.pt
+
+# IDE / Editor configuration
+.vscode/
+.idea/
+
+# Temporary / cleanup scripts
+test_clean.py
+clean_all.py
